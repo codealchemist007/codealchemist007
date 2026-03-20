@@ -4,9 +4,6 @@
 ![218883](https://github.com/user-attachments/assets/a997f25e-7258-491d-b233-bc3abf3bf46f)
 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codealchemist007&label=Profile%20views&color=0e75b6&style=flat" alt="codealchemist007" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=codealchemist007" alt="codealchemist007" /></a> </p>
 
 - 📫 How to reach me: **swastikroy157@gmail.com**
 
